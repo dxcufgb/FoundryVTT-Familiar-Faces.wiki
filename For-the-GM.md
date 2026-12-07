@@ -35,4 +35,4 @@ Places are managed the same way in the **Places** list: open, change or remove t
 
 ## During combat
 
-The GM can still add and share NPCs during combat; players can't. See [Settings](Settings#no-new-npcs-in-the-middle-of-a-fight).
+The GM can still add and share NPCs, places and factions during combat; players can't while a combat is running on the scene they are viewing. See [Settings](Settings#no-new-entries-in-the-middle-of-a-fight).
