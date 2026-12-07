@@ -11,11 +11,11 @@
 | Show the names of NPCs the party knows | World | When an NPC is in every player's Familiar Faces, all its tokens show their name to everyone on hover (see below). On by default. |
 | Right-click NPC tokens | User | Players: the *Add to my Familiar Faces* menu on NPC tokens. GM: the Familiar Faces button on NPC token HUDs. |
 
-## No new NPCs in the middle of a fight
+## No new entries in the middle of a fight
 
-Nobody has time to make new acquaintances during combat. While a combat encounter is running (it has started), players can't add NPCs – not from tokens, selected names, journals or the **Add NPC** button – and can't share NPCs with the party. Right-clicking an NPC token or a selected name says so instead, and the Add NPC button is greyed out.
+Nobody has time to make new acquaintances during combat. While a combat that has started is running on the scene a player is viewing (or one that isn't linked to any scene), that player can't add NPCs, places or factions – not from tokens, selected names, journals, the Scenes directory or the **Add** buttons at the bottom of the lists – and can't share them with the party. Right-clicking an NPC token or a selected name says so instead, and the Add buttons are greyed out.
 
-Opening NPCs and writing notes still work, and everything is back as soon as the combat ends. The GM can still add and share NPCs during combat. Places and factions aren't affected: you can always note where you are.
+A fight on another scene doesn't block anyone. Opening entries and writing notes still work, and everything is back as soon as the combat ends or the player views another scene. The GM is never blocked.
 
 ## Names on hover for NPCs the party knows
 
