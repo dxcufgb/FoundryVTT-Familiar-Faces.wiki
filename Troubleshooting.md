@@ -6,8 +6,8 @@ The first time a GM opens the world with the module enabled, it sets up its stor
 **I get the module's menu instead of the normal right-click menu.**
 Hold **Shift** while right-clicking to get the normal menu instead. The menus can be turned off per user in [Settings](Settings) (**Right-click selected names**, **Right-click journal images (GM)**, **Right-click NPC tokens**).
 
-**Players can't add or share NPCs.**
-While a combat encounter is running (it has started), players can't add NPCs or share them with the party; the Add NPC button is greyed out. Everything is back as soon as the combat ends. Places and factions aren't affected. See [Settings](Settings#no-new-npcs-in-the-middle-of-a-fight).
+**Players can't add or share NPCs, places or factions.**
+While a combat that has started is running on the scene a player is viewing (or one not linked to a scene), that player can't add NPCs, places or factions or share them with the party; the Add buttons are greyed out. A fight on another scene doesn't block them, and everything is back as soon as the combat ends. The GM is never blocked. See [Settings](Settings#no-new-entries-in-the-middle-of-a-fight).
 
 **Players can't add NPCs, places or factions for the whole party.**
 That needs **Players can add NPCs, places and factions** in [Settings](Settings) (off by default). Players can always add them to their own lists.
