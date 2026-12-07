@@ -29,7 +29,7 @@ With **Dxcufgb's Quest log** active, new notes link the quests, quest rewards an
 ## More
 
 - [Works with Quest Log](Works-with-Quest-Log): links between this module and Dxcufgb's Quest log.
-- [Settings](Settings): every option, no new NPCs in a fight, and names on hover.
+- [Settings](Settings): every option, no new entries in a fight, and names on hover.
 - [Credits](Credits): where the placeholder pictures come from.
 
 ## For module authors
